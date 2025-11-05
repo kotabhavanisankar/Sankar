@@ -18,7 +18,7 @@
 🚀 I'm a recent Computer Science graduate passionate about backend development and building scalable applications.  
 🌱 Currently learning Angular and frontend technologies to become a full-stack developer.  
 💡 I enjoy solving problems using Java, Spring Boot, and efficient algorithms.  
-📂 Worked on real-world projects like *Job Portal* and *Laptop Management System* using Spring Boot and MySQL.  
+📂 Worked on real-world projects like *Book locator* and *Laptop Management System* using Spring Boot with java and MySQL.  
 🎯 Always eager to improve my coding skills and contribute to meaningful projects.  
 📍 Based in Visakhapatnam, India.
 
@@ -40,9 +40,9 @@
 
 | Project | Description | Tech Stack |
 |--------|-------------|------------|
-| 🧳 *Job Portal* | Full CRUD functionality to manage job applications with filters and search options | Spring Boot, MySQL, Angular |
+| 🧳 *Book locator* | Final year project: Developed an Indoor Positioning System (IPS) for effortless book discovery in libraries. | MEAN Stack |
 | 💻 *Laptop Management System* | Backend system for managing laptops assigned to employees | Spring Boot, MySQL |
-| 📘 *Gen AI Tutor* | Final year project: An AI-based tutor to help students learn more effectively | Java, Machine Learning APIs |
+
 
 ---
 
@@ -51,7 +51,7 @@
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=HariKumarSiriki&show_icons=true&theme=radical" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Kotabhavanisankar&show_icons=true&theme=radical" alt="GitHub Stats" />
     </td>
   </tr>
 </table>
@@ -59,7 +59,7 @@
 <table>
   <tr>
     <td>
-       <img src="https://streak-stats.demolab.com/?user=HariKumarSiriki&theme=radical" alt="GitHub Streak" />
+       <img src="https://streak-stats.demolab.com/?user=kotabhavanisankar&theme=radical" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
@@ -68,11 +68,11 @@
 
 ### 📫 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/harikumarsiriki)  
-[![Gmail](https://img.shields.io/badge/-Email-c14438?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:harikumarsiriki@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/bhavanisankar25/)  
+[![Gmail](https://img.shields.io/badge/-Email-c14438?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:kotabhavanisankar@gmail.com)
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HariKumarSiriki&label=Profile%20Views&color=brightgreen&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=kotabhavanisankar&label=Profile%20Views&color=brightgreen&style=flat" alt="Profile Views" />
 </p>
