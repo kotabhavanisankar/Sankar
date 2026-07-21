@@ -39,9 +39,9 @@
 ### 🚀 Projects
 
 | Project | Description | Tech Stack |
-|--------|-------------|------------|
-| 🧳 *Book locator* | Final year project: Developed an Indoor Positioning System (IPS) for effortless book discovery in libraries. | MEAN Stack |
-| 💻 *Laptop Management System* | Backend system for managing laptops assigned to employees | Spring Boot, MySQL |
+|-------- |-------------|------------|
+| 🧳 *Book locator* | Final year project: Developed an Indoor Positioning System (IPS) for effortless book discovery in libraries. | Java, Android,IPS, Mysql |
+| 💻 *Student Management System* | Backend system for managing laptops assigned to employees |Java, Spring Boot, MySQL, Rest API, Javascript, Post man |
 
 
 ---
